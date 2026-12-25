@@ -1,1 +1,1 @@
-def start_app(): print("Course Portal - Faculty Edition")
+def start_app(): print("Course Portal - Unified Edition")
